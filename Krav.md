@@ -18,3 +18,5 @@
 - Behöver kunna kommentera/anteckna varje kund/lead. Kommenteras ofta efter kontakt.
 - Systemet ska köras på plats men ska kunna kopplas till via vpn.
 - Status på leads. ex. inte kontaktad - kontaktad - väntar svar - hanterad. 
+
+![image0](https://github.com/Nilscarling3/Testrep/assets/157025680/ada37f40-c91b-46c9-9d41-da9954e53ccb)
